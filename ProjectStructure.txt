@@ -1,0 +1,32 @@
+JarvisAI/
+│── main.py                 # Entry point for your Jarvis AI
+│── requirements.txt        # Dependencies (speechrecognition, pyttsx3, openai, etc.)
+│── config/
+│   ├── settings.py         # General settings (voice, hotword, etc.)
+│   └── secrets.env         # Your API keys (hidden from GitHub)
+│
+│── core/                   # Core functionalities
+│   ├── __init__.py
+│   ├── speech_recognition.py   # Voice input
+│   ├── text_to_speech.py       # Voice output
+│   ├── nlp.py                  # Natural Language Processing
+│   └── commands.py             # Main command handler
+│
+│── modules/                # Jarvis skills
+│   ├── __init__.py
+│   ├── weather.py          # Weather API
+│   ├── jokes.py            # Joke API
+│   ├── news.py             # News API
+│   ├── system_control.py   # Open apps, volume control, etc.
+│   ├── smart_home.py       # Control IoT/ESP32 devices
+│   └── music.py            # Play music / YouTube
+│
+│── utils/                  # Helper functions
+│   ├── logger.py           # Logging system
+│   ├── helpers.py          # Extra helper functions
+│   └── security.py         # Token validation / API key loader
+│
+└── data/
+    ├── user_profile.json   # Store user preferences
+    ├── chat_history.txt    # Conversations log
+    └── commands.json       # Custom commands mapping
